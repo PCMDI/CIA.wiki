@@ -5,8 +5,8 @@
   * [ ] check `src/write_json.py`
   * [ ] `cp recipe/meta.yaml.in recipe/meta.yaml`
   * [ ] check `recipe/meta.yaml`
-     * [ ] check `version` (replace `@VERSION@`)
-     * [ ] check `git_rev` in perfect world should be matching `version`, (replace `@UVCDAT_BRANCH@`)
+     * [ ] check `version` (replace `@VERSION@`), e.g. `version: 0.0.3`
+     * [ ] check `git_rev` in perfect world should be matching `version`, (replace `@UVCDAT_BRANCH@`), `git_rev` is the git commit or tag point you want to build from.
      * [ ] change (`@BUILD_NUMBER@`) usually you want `0` in here.
 * [ ] Tag master to match `version` in `recipe/meta.yaml`
      * `git tag -a 0.0.3`
