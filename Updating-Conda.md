@@ -13,10 +13,8 @@
      * `git push --tags`
 * [ ] Create conda package: `conda build recipe`
 
-## Bypassing firewalls
-
-* [ ]  conda config --set ssl_verify false
-* [ ]  binstar config --set ssl_verify False
+* [ ]  conda config --set ssl_verify false # (if needed to bypass firewall)
+* [ ]  binstar config --set ssl_verify False  # (if needed to bypass firewall)
 
 * [ ] Upload to conda: `anaconda upload /home/doutriaux1/anaconda2/conda-bld/noarch/cia-0.0.3-0.tar.bz2 -u pcmdi`
 
